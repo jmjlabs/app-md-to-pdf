@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>app-md-to-pdf | @jmjlabs Native PDF 1.4 Typesetting Compiler</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">jmjlabs</span>
+        <h1>app-md-to-pdf</h1>
+      </div>
+
+      <div class="controls">
+        <select id="format-select" aria-label="Paper Size">
+          <option value="A4" selected>Paper: ISO A4 (210 x 297 mm)</option>
+          <option value="LETTER">Paper: US Letter (8.5 x 11 in)</option>
+        </select>
+        <select id="fontsize-select" aria-label="Base Font Size">
+          <option value="9.5">9.5 pt (Compact)</option>
+          <option value="10.5" selected>10.5 pt (Editorial)</option>
+          <option value="12">12.0 pt (Large)</option>
+        </select>
+        <input id="header-input" type="text" value="jmjlabs Architecture Specification" placeholder="Running header..." />
+        <button type="button" id="download-pdf-btn" class="btn-primary">Compile &amp; Download .pdf</button>
+      </div>
+    </header>
+
+    <main class="studio-grid">
+      <section class="pane">
+        <div class="pane-head">
+          <span>MARKDOWN SOURCE</span>
+          <span id="pdf-telemetry">0 pages &middot; 0 KB</span>
+        </div>
+        <textarea id="md-source" spellcheck="false" aria-label="Markdown Source"></textarea>
+      </section>
+
+      <section class="pane preview-pane">
+        <div class="pane-head">
+          <span>LIVE PAGINATED SHEET PREVIEW (CANVAS 2D VECTOR PROOF)</span>
+          <span>Exact AFM Coordinate Proof</span>
+        </div>
+        <div id="sheets-scroll" class="sheets-scroll"></div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

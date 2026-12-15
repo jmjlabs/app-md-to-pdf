@@ -1,0 +1,17 @@
+{
+  "name": "@jmjlabs/app-md-to-pdf",
+  "version": "1.0.0",
+  "description": "Zero-dependency Markdown-to-PDF 1.4 binary compiler and paginated document studio built in strict TypeScript, featuring Type-1 AFM metric word-wrapping, multi-page A4/Letter pagination, and native ISO 32000 PDF byte-stream serialization.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}
